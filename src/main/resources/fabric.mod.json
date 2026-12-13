@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "fpslite",
+  "version": "${version}",
+  "name": "FPS Lite",
+  "description": "Goruntuyu ve oynanisi degistirmeden FPS kazandiran kucuk istemci modu.",
+  "authors": ["Senin Adin"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.fpslite.FpsLiteClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "recommends": {
+    "sodium": "*",
+    "lithium": "*",
+    "entityculling": "*",
+    "immediatelyfast": "*",
+    "ferritecore": "*",
+    "modernfix": "*"
+  }
+}
