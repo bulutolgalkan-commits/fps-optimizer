@@ -6,7 +6,6 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.option.CloudRenderMode;
 import net.minecraft.client.option.GameOptions;
-import net.minecraft.client.option.ParticlesMode;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -33,9 +32,6 @@ public class FpsLiteClient implements ClientModInitializer {
         o.getMaxFps().setValue(clamp(cfg.maxFps, 10, 260));
 
         // Asagidakiler goruntuyu degistirir, sadece config'te acilirsa uygulanir
-        if (cfg.visualMinimalParticles) {
-            o.getParticles().setValue(ParticlesMode.MINIMAL);
-        }
         if (cfg.visualDisableClouds) {
             o.getCloudRenderMode().setValue(CloudRenderMode.OFF);
         }
